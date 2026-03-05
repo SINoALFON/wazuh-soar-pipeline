@@ -39,5 +39,6 @@ The goal was to move beyond simple log collection to automated threat enrichment
 - Integrated Shuffle to automate the manual steps of an investigation.
 - Upon detection of an IOC, the pipeline triggers an automated workflow that queries the VirusTotal API for file/IP reputation.
 <img width="1119" height="332" alt="image" src="https://github.com/user-attachments/assets/ed24fe99-a7dc-4215-ac3e-e42ac819be28" />
+
 - The system automatically enriches the alert and generates a comprehensive incident ticket in TheHive, reducing the Mean Time to Respond by eliminating manual lookups.
 <img width="1204" height="707" alt="image" src="https://github.com/user-attachments/assets/467fbc6e-0b5e-4946-9059-30013112f0bd" />
