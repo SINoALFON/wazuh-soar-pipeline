@@ -26,7 +26,7 @@ The goal was to move beyond simple log collection to automated threat enrichment
 
 # Outcomes 
 ### 1. Endpoint Monitoring and SIEM Integration
-- Successfully deployed the Wazuh manager in the cloud and registered a Windows 11 endpoint.
+- Successfully deployed the Wazuh manager in the cloud and registered a Windows 10 endpoint.
 <img width="1717" height="515" alt="image" src="https://github.com/user-attachments/assets/61ae962c-8d05-4669-bf9a-d23de1719f29" />
 
 ### 2. Detection of Credential Access
